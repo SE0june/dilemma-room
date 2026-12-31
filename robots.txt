@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://se0june.github.io/dilemma-room/sitemap.xml
