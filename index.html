@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dilemma Room: free horror game for Mac and Windows</title>
-<meta name="description" content="Download Dilemma Room, a free first-person horror game for Mac and Windows. Choose the left door or the right. Twenty rooms, thirteen monsters, and at least one behind every door.">
+<meta name="description" content="Download Dilemma Room, a free first-person horror game for Mac and Windows. Forty rooms, twenty monsters, and at least one behind every door.">
 <meta name="theme-color" content="#0b0a09">
 <link rel="canonical" href="https://se0june.github.io/dilemma-room/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dilemma Room">
 <meta property="og:title" content="Dilemma Room">
-<meta property="og:description" content="Free first-person horror game for Mac and Windows. Twenty rooms, thirteen monsters, and at least one behind every door.">
+<meta property="og:description" content="Free first-person horror game for Mac and Windows. Forty rooms, twenty monsters, and at least one behind every door.">
 <meta property="og:url" content="https://se0june.github.io/dilemma-room/">
 <meta property="og:image" content="https://se0june.github.io/dilemma-room/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Dilemma Room", "url": "https://se0june.github.io/dilemma-room/", "image": "https://se0june.github.io/dilemma-room/img/og.jpg", "description": "Free first-person horror game for Mac and Windows. Twenty rooms, thirteen monsters, and at least one behind every door.", "genre": ["Horror", "Survival"], "playMode": "https://schema.org/SinglePlayer", "gamePlatform": ["macOS", "Windows"], "operatingSystem": "macOS 13 or later, Windows 10 or later", "applicationCategory": "Game", "softwareVersion": "1.0.1", "inLanguage": "en", "downloadUrl": ["https://github.com/SE0june/dilemma-room/releases/latest/download/Dilemma-Room-Mac-Apple-Silicon.dmg", "https://github.com/SE0june/dilemma-room/releases/latest/download/Dilemma-Room-Mac-Intel.dmg", "https://github.com/SE0june/dilemma-room/releases/latest/download/Dilemma-Room-Windows-Setup.exe"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Dilemma Room", "url": "https://se0june.github.io/dilemma-room/", "image": "https://se0june.github.io/dilemma-room/img/og.jpg", "description": "Free first-person horror game for Mac and Windows. Forty rooms, twenty monsters, and at least one behind every door.", "genre": ["Horror", "Survival"], "playMode": "https://schema.org/SinglePlayer", "gamePlatform": ["macOS", "Windows"], "operatingSystem": "macOS 13 or later, Windows 10 or later", "applicationCategory": "Game", "softwareVersion": "1.1.0", "inLanguage": "en", "downloadUrl": ["https://github.com/SE0june/dilemma-room/releases/latest/download/Dilemma-Room-Mac-Apple-Silicon.dmg", "https://github.com/SE0june/dilemma-room/releases/latest/download/Dilemma-Room-Mac-Intel.dmg", "https://github.com/SE0june/dilemma-room/releases/latest/download/Dilemma-Room-Windows-Setup.exe"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}}</script>
 <link rel="icon" href="img/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="img/touch.png">
 <link rel="preload" href="fonts/serif-900.woff2" as="font" type="font/woff2" crossorigin>
@@ -85,7 +85,7 @@ section{padding:clamp(64px,9vw,150px) var(--pad)}
 .pic{position:relative;aspect-ratio:66/39;overflow:hidden;background:#171512}
 .steps h3{display:flex;align-items:baseline;gap:.5em;margin-top:.9em;font:900 clamp(21px,1.9vw,32px)/1.12 var(--serif)}.steps h3 span{color:var(--dim)}
 .steps p{margin-top:.5em;color:var(--soft);max-width:30em}.steps p b{color:var(--paper);font-weight:700}
-.why{margin-top:clamp(30px,3.4vw,54px);max-width:44em;color:var(--dim)}
+.why{margin-top:clamp(30px,3.4vw,54px);max-width:44em;color:var(--dim)}.why+.why{margin-top:.8em}
 /* 그림 1: 내려받은 파일 */
 .file{display:grid;place-content:center;justify-items:center;gap:12px;background:radial-gradient(ellipse at 50% 30%,#2b2823,#12110f 75%)}.file img{width:clamp(76px,8vw,124px);height:auto;filter:drop-shadow(0 8px 14px rgba(0,0,0,.6))}.file span{font-size:.86em;color:var(--soft)}
 /* 그림 2: 끌어다 놓기 */
@@ -104,7 +104,8 @@ section{padding:clamp(64px,9vw,150px) var(--pad)}
 .rooms{padding-top:clamp(30px,4vw,60px)}
 .rooms h2{max-width:13em}
 .rooms>p{margin-top:1.2em;max-width:36em;color:var(--soft)}
-.strip{display:flex;gap:clamp(8px,1vw,18px);height:min(66vh,48vw);margin-top:clamp(30px,4vw,64px)}
+.ch{margin-top:clamp(40px,4.6vw,76px);font:900 clamp(25px,2.7vw,44px)/1.1 var(--serif)}.rooms>.chp{margin-top:.55em;max-width:48em}
+.strip{display:flex;gap:clamp(8px,1vw,18px);height:min(66vh,48vw);margin-top:clamp(16px,1.7vw,28px)}
 .strip figure{position:relative;flex:1 1 0;min-width:0;overflow:hidden;border:solid #57534a;border-width:clamp(7px,.72vw,13px) clamp(7px,.72vw,13px) 0;box-shadow:inset 0 0 0 1px #000,0 clamp(7px,.72vw,13px) 0 #1a1815;transition:flex-grow .7s cubic-bezier(.25,.1,.2,1)}
 .strip img{position:absolute;left:50%;top:0;height:100%;width:auto;max-width:none;aspect-ratio:16/9;object-fit:cover;transform:translateX(var(--x,-50%));transition:transform .7s cubic-bezier(.25,.1,.2,1),filter .5s;filter:brightness(.82)}
 .strip figure:hover,.strip figure:focus-visible{flex-grow:4.6}.strip figure:hover img,.strip figure:focus-visible img{transform:translateX(-50%);filter:none}
@@ -129,8 +130,8 @@ footer{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;padding:30px
 <header class="hall">
   <div class="set" id="set">
     <img src="img/hall-1600.webp" srcset="img/hall-1000.webp 1000w,img/hall-1600.webp 1600w,img/hall-2560.webp 2560w" sizes="max(100vw,178vh)" width="1600" height="900" alt="A corridor with two doors. Something stands behind each of them." fetchpriority="high">
-    <a class="door l" id="mac" href="https://github.com/SE0june/dilemma-room/releases/latest/download/Dilemma-Room-Mac-Apple-Silicon.dmg" data-os="mac"><span class="leaf"><b>Mac</b><i>Download<small>130 MB</small></i></span></a>
-    <a class="door r" id="win" href="https://github.com/SE0june/dilemma-room/releases/latest/download/Dilemma-Room-Windows-Setup.exe" data-os="win"><span class="leaf"><b>Windows</b><i>Download<small>143 MB</small></i></span></a>
+    <a class="door l" id="mac" href="https://github.com/SE0june/dilemma-room/releases/latest/download/Dilemma-Room-Mac-Apple-Silicon.dmg" data-os="mac"><span class="leaf"><b>Mac</b><i>Download<small>153 MB</small></i></span></a>
+    <a class="door r" id="win" href="https://github.com/SE0june/dilemma-room/releases/latest/download/Dilemma-Room-Windows-Setup.exe" data-os="win"><span class="leaf"><b>Windows</b><i>Download<small>166 MB</small></i></span></a>
     <div class="dim"></div><div class="dim r"></div>
     <div class="sign">
       <h1><span class="vh">Dilemma Room</span><span class="logo" aria-hidden="true">DILEMMA<small><b>R</b><b>O</b><b>O</b><b>M</b></small><span>DILE<s>MMA</s><small><b>R</b><b>O</b><s>O</s><s>M</s></small></span><span class="b"><s>DILE</s>MMA<small><s>R</s><s>O</s><b>O</b><b>M</b></small></span></span></h1>
@@ -155,17 +156,28 @@ footer{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;padding:30px
     <li><div class="pic setup"><div class="win"><img src="img/setup.webp" alt=""><div><b>Dilemma Room</b><u>Install</u></div></div></div><h3><span>3</span>Click Install</h3><p>Then click <b>Finish</b> to play. The game also puts an icon on your desktop.</p></li>
   </ol>
   <p class="why">Your computer asks because the game does not have a paid Apple or Microsoft certificate. It plays without the internet, and your saves stay on your computer.</p>
+  <p class="why">Already have version 1.0? Download this one and install it over the old game. You keep your progress.</p>
 </section>
 
 <section class="rooms" aria-label="The game">
-  <h2>Twenty rooms. Thirteen monsters. At least one behind every door.</h2>
-  <p>Take the left door or the right, then cross the room before something reaches you. Some rooms stay locked until everything inside is dead. Pick up coins on the way and spend them at the shop, if you make it that far.</p>
+  <h2>Forty rooms. Twenty monsters. At least one behind every door.</h2>
+  <p>Pick a door, then cross the room before something reaches you. Some rooms stay locked until everything inside is dead. Pick up coins on the way and spend them at the shop, if you make it that far.</p>
+  <h3 class="ch">Chapter 1</h3>
   <div class="strip">
     <figure tabindex="0"><img src="img/watch.webp" width="1280" height="720" loading="lazy" alt="A white mannequin stands in an empty tiled corridor"></figure>
     <figure tabindex="0" style="--x:-52%"><img src="img/skull.webp" width="1280" height="720" loading="lazy" alt="Shooting a skull-faced monster in a room covered with red veins"></figure>
     <figure tabindex="0"><img src="img/shop.webp" width="1280" height="720" loading="lazy" alt="A shopkeeper with a sack over his head behind a wooden counter"></figure>
     <figure tabindex="0"><img src="img/hound.webp" width="1280" height="720" loading="lazy" alt="A wide-mouthed beast crouches in the dark"></figure>
     <figure tabindex="0"><img src="img/giant.webp" width="1280" height="720" loading="lazy" alt="A giant with a mouth in its stomach raises its arms"></figure>
+  </div>
+  <h3 class="ch">Chapter 2</h3>
+  <p class="chp">More doors to choose from, an elevator, three new guns and a shopkeeper with a television for a head.</p>
+  <div class="strip">
+    <figure tabindex="0"><img src="img/doll.webp" width="1280" height="720" loading="lazy" alt="A doll with black eyes walks across a frozen room"></figure>
+    <figure tabindex="0" style="--x:-51%"><img src="img/worm.webp" width="1280" height="720" loading="lazy" alt="Firing a shotgun at a worm that bursts out of the ground"></figure>
+    <figure tabindex="0"><img src="img/shop2.webp" width="1280" height="720" loading="lazy" alt="A shopkeeper with a television for a head, behind a counter of guns and gear"></figure>
+    <figure tabindex="0"><img src="img/jester.webp" width="1280" height="720" loading="lazy" alt="A grinning jester stands in a striped circus tent"></figure>
+    <figure tabindex="0"><img src="img/hand.webp" width="1280" height="720" loading="lazy" alt="A giant hand with a mouth in its palm rises in a dark hall"></figure>
   </div>
 </section>
 
@@ -176,11 +188,12 @@ footer{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;padding:30px
     <dt>Space</dt><dd>About 400 MB</dd>
     <dt>Controls</dt><dd>Keyboard and mouse. Headphones help.</dd>
     <dt>Saves</dt><dd>Three save files and your best record</dd>
+    <dt>Updates</dt><dd>Automatic, when you open the game online</dd>
     <dt>Price</dt><dd>Free</dd>
   </dl>
 </section>
 </main>
-<footer><img src="img/icon.png" width="44" height="44" alt=""><span>Dilemma Room 1.0.1</span><a href="https://github.com/SE0june/dilemma-room/releases/latest/download/Dilemma-Room-Mac-Apple-Silicon.dmg" data-os="mac">Mac, Apple silicon</a><a href="https://github.com/SE0june/dilemma-room/releases/latest/download/Dilemma-Room-Mac-Intel.dmg" data-os="mac">Mac, Intel</a><a href="https://github.com/SE0june/dilemma-room/releases/latest/download/Dilemma-Room-Windows-Setup.exe" data-os="win">Windows</a></footer>
+<footer><img src="img/icon.png" width="44" height="44" alt=""><span>Dilemma Room 1.1.0</span><a href="https://github.com/SE0june/dilemma-room/releases/latest/download/Dilemma-Room-Mac-Apple-Silicon.dmg" data-os="mac">Mac, Apple silicon</a><a href="https://github.com/SE0june/dilemma-room/releases/latest/download/Dilemma-Room-Mac-Intel.dmg" data-os="mac">Mac, Intel</a><a href="https://github.com/SE0june/dilemma-room/releases/latest/download/Dilemma-Room-Windows-Setup.exe" data-os="win">Windows</a></footer>
 <script>
 (()=>{'use strict';
 const $=i=>document.getElementById(i),LIVE=true,P=((navigator.userAgentData&&navigator.userAgentData.platform)||navigator.platform||'')+' '+navigator.userAgent,touch=/iPhone|iPad|Android/i.test(P)||/Mac/.test(P)&&navigator.maxTouchPoints>1,os=touch?'':/Mac/i.test(P)?'mac':/Win/i.test(P)?'win':'';
